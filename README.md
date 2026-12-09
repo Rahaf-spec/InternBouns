@@ -67,7 +67,7 @@ The system uses a normalized relational database schema consisting of:
 <img width="1275" height="659" alt="Screenshot 2026-12-09 235410" src="https://github.com/user-attachments/assets/6ae3274f-b473-47e6-b807-d0c56474fb8f" />
 
 ### 6. Survey Analytics & Detailed Responses
-![Survey Analytics](screenshots/survey-analytics.png)
+<img width="1279" height="681" alt="Screenshot 2026-12-10 000632" src="https://github.com/user-attachments/assets/6a998286-53c4-4c2c-a755-0a13be3e90e0" />
 
 ### 7. Relational Database Architecture (ERD)
 <img width="1157" height="516" alt="Screenshot 2026-12-10 000025" src="https://github.com/user-attachments/assets/c45f81cc-4b6a-48ae-b868-0992fe3ddf71" />
